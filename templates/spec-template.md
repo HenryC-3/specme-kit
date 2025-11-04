@@ -113,3 +113,38 @@
 - **SC-002**: [Measurable metric, e.g., "System handles 1000 concurrent users without degradation"]
 - **SC-003**: [User satisfaction metric, e.g., "90% of users successfully complete primary task on first attempt"]
 - **SC-004**: [Business metric, e.g., "Reduce support tickets related to [X] by 50%"]
+
+## UI/UX Specification *(mandatory for UI features)*
+
+### Information Architecture & Navigation
+
+- Flows: [List primary user flows → screens]
+- Screen map: [Screen name → entry points → exit routes]
+- Terminology: [Canonical terms used across UI]
+
+### Screens & Layout
+
+- Layout system: [Grid definition (e.g., 12-col), spacing scale (e.g., 8/12/16/24)]
+- For each screen: [Purpose, key regions, primary action]
+- Visual hierarchy: [Heading levels, color usage, density]
+
+### Components & States
+
+- Component inventory: [Spec component name → library component (Headless UI + Tailwind) or pattern]
+- Status matrix (per screen and key components): Empty, Loading, Success, Error, NoPermission, Offline
+- State behaviors: [Enable/disable rules, loading indicators, error messaging]
+
+### Interaction & Feedback
+
+- Primary interactions: [Action → feedback → next state]
+- Micro-interactions: [Hover/active/press/loading; durations/easing]
+
+### Copy & Visual Language
+
+- Voice & tone: [Concise, action-first, domain terms]
+- Key messages: [Errors, confirmations, empty states]
+
+### Responsive & Platform Differences (if applicable)
+
+- Breakpoints: [e.g., sm/md/lg/xl]
+- Touch/keyboard specifics: [If relevant]

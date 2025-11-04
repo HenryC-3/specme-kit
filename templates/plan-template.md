@@ -26,12 +26,21 @@
 **Performance Goals**: [domain-specific, e.g., 1000 req/s, 10k lines/sec, 60 fps or NEEDS CLARIFICATION]  
 **Constraints**: [domain-specific, e.g., <200ms p95, <100MB memory, offline-capable or NEEDS CLARIFICATION]  
 **Scale/Scope**: [domain-specific, e.g., 10k users, 1M LOC, 50 screens or NEEDS CLARIFICATION]
+**UI Framework**: Headless UI + Tailwind (default unless overridden)
 
 ## Constitution Check
 
 *GATE: Must pass before Phase 0 research. Re-check after Phase 1 design.*
 
 [Gates determined based on constitution file]
+
+UI/UX Gates (if applicable):
+- Status matrix present for screens and key components
+- Screen-flow mapping and navigation defined
+- Component mapping table (Spec → Headless UI + Tailwind) provided
+- Layout system documented (grid, spacing scale) and applied
+- Micro-interactions/feedback rules stated for primary actions
+- Copy/visual hierarchy conventions defined
 
 ## Project Structure
 
@@ -93,6 +102,12 @@ ios/ or android/
 
 **Structure Decision**: [Document the selected structure and reference the real
 directories captured above]
+
+## Design System Binding
+
+- Component mapping table: [Spec component → Headless UI + Tailwind]
+- Screen → Flow mapping: [Screen name → flow(s) and primary action]
+- Layout tokens: [Grid, spacing scale, color usage]
 
 ## Complexity Tracking
 

@@ -73,6 +73,20 @@ Examples of foundational tasks (adjust based on your project):
 
 ---
 
+## Phase 2.5: Prototype Validation (Recommended)
+
+**Purpose**: Generate lightweight HTML prototypes to validate flows, layouts, and primary interactions before implementation
+
+- [ ] T00A [P] Select UI framework defaults (Headless UI + Tailwind via CDN for prototypes)
+- [ ] T00B [P] For each screen (from spec/plan): Generate prototype in `prototypes/[screen].html`
+- [ ] T00C [P] Add data-region/data-component/data-interactions annotations for all key regions and actions
+- [ ] T00D Run UX check (mcp-chrome-devtools) and record findings in `prototypes/report.md`
+- [ ] T00E Address critical UX findings before proceeding to User Stories
+
+**Checkpoint**: Prototypes reviewed; critical issues resolved
+
+---
+
 ## Phase 3: User Story 1 - [Title] (Priority: P1) 🎯 MVP
 
 **Goal**: [Brief description of what this story delivers]

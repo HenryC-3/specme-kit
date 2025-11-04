@@ -24,10 +24,14 @@ You **MUST** consider the user input before proceeding (if not empty).
 
 3. **Execute plan workflow**: Follow the structure in IMPL_PLAN template to:
    - Fill Technical Context (mark unknowns as "NEEDS CLARIFICATION")
-   - Fill Constitution Check section from constitution
+   - Fill Constitution Check section from constitution (include UI/UX gates)
    - Evaluate gates (ERROR if violations unjustified)
    - Phase 0: Generate research.md (resolve all NEEDS CLARIFICATION)
    - Phase 1: Generate data-model.md, contracts/, quickstart.md
+   - Phase 1: Design system binding (Headless UI + Tailwind by default):
+     - Create component mapping table (spec component → library component)
+     - Confirm grid/spacing scale and visual hierarchy conventions
+     - Produce screen-flow mapping (screen → flows and primary actions)
    - Phase 1: Update agent context by running the agent script
    - Re-evaluate Constitution Check post-design
 

@@ -3,6 +3,18 @@
 
 ## Core Principles
 
+### UI/UX Principles (MUST)
+- Defaults: Headless UI + Tailwind for UI implementation unless explicitly overridden at project level.
+- Define flows → screens → layout before implementation. Every primary user goal maps to one or more screens.
+- Status matrix required for each screen and key components: Empty, Loading, Success, Error, NoPermission, Offline.
+- Screen layout must declare: grid system, spacing scale, visual hierarchy (typography and color usage), and primary actions.
+- Component mapping table is required (spec component → library component or pattern).
+- Micro-interactions and feedback rules must exist for primary actions (press, loading, confirmation) with consistent durations and easing.
+- Performance experience targets must be stated (e.g., primary action perceived feedback < 100ms, route transition < 300ms).
+
+### A11y (OPTIONAL)
+- Accessibility is encouraged but not a blocking gate in this project baseline. Teams may opt-in and make it MUST in local constitution.
+
 ### [PRINCIPLE_1_NAME]
 <!-- Example: I. Library-First -->
 [PRINCIPLE_1_DESCRIPTION]
